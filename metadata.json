@@ -1,0 +1,6 @@
+{
+  "name": "AppHub Market",
+  "description": "A digital distribution platform for Mobile/Desktop Apps, Telegram Bots, and Web Programs with full-stack user and developer dashboards, wallet management, multi-language, and multi-currency support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
